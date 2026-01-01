@@ -1,0 +1,35 @@
+# VETO: Verified Safe RL
+# Python 3.8+ required
+
+# Core dependencies
+torch>=2.0.0
+numpy>=1.21.0
+scipy>=1.7.0
+
+# RL and environments
+gymnasium>=0.28.0
+stable-baselines3>=2.0.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.12.0
+tensorboard>=2.10.0
+
+# Configuration
+pyyaml>=6.0
+hydra-core>=1.3.0
+omegaconf>=2.3.0
+
+# Utilities
+tqdm>=4.64.0
+pandas>=1.4.0
+wandb>=0.15.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Optional: for baseline comparisons
+# Install these from their official repositories:
+# LAMBDA: pip install git+https://github.com/yardenas/la-mbda.git
+# WCSAC: pip install git+https://github.com/AlgTUDelft/WCSAC.git

@@ -1,0 +1,37 @@
+{
+  "VETO": {
+    "reward_mean": 21007.34,
+    "reward_std": 17.97,
+    "violations_total": 0,
+    "violation_rate_pct": 0.0,
+    "time_mean": 17.01
+  },
+  "CPO": {
+    "reward_mean": 30800.54,
+    "reward_std": 2167.89,
+    "violations_total": 20276,
+    "violation_rate_pct": 40.552,
+    "time_mean": 3.51
+  },
+  "RCPO": {
+    "reward_mean": 32502.73,
+    "reward_std": 3256.7,
+    "violations_total": 23340,
+    "violation_rate_pct": 46.68,
+    "time_mean": 3.39
+  },
+  "LAMBDA": {
+    "reward_mean": 26339.59,
+    "reward_std": 2464.37,
+    "violations_total": 4600,
+    "violation_rate_pct": 9.2,
+    "time_mean": 4.5
+  },
+  "WCSAC": {
+    "reward_mean": 38734.58,
+    "reward_std": 6480.61,
+    "violations_total": 38579,
+    "violation_rate_pct": 77.158,
+    "time_mean": 4.34
+  }
+}
